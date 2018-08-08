@@ -1,4 +1,3 @@
-# Testing:
 
 We design some explicit test for check all part of the edibles spectrum object. 
 
