@@ -31,3 +31,17 @@ This test is similar to test 3, with fixed delta_lambda = 0.08 A.
 
 ### Voigt fitting 6:
 This test is similar to test 3, with a nonlinear wavelength grid.
+
+### multi-component Voigt fitting 1:
+In this test, we added the following component to test 3 to check the multi-component Voigt fitting of edibles package
+
+  `column density = 11.17`
+
+  `Doppler parameter = 4.13`
+
+### multi-component Voigt fitting 2:
+In this test, we want to check the modeling of multi-transition of the same line simultaneously. Therefore add the NaI D line at 5896 A with to the component of test 3.
+
+
+### error estimation:
+In this test, we run the test 3 for 100 times and return the error estimation for all returned parameters.
