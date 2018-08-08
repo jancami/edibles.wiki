@@ -1,1 +1,0 @@
-For testing the edibles spectrum object we design some test to check the entire package when updated with new objects.
