@@ -12,6 +12,8 @@ Following our brainstorm on Aug 7, here is what we decided about what the code s
 * Some more discussion will be needed to decide on what output, plots and save/restore options we need to build in. 
 
 The Voigt Function: see VoigtFit paper, Eq. 2--4. 
+Will return exp(-tau). 
+
 There are two cases: 
 . Known line: f and lambda are known; 4 parameters remain: b, Gamma, N, v_cloud (note that v_cloud is not included in the VoigtFit paper). 
 . Unknown line: ambiguity between f and N for intensity, and between lambda and v_cloud for position of line. Use the same function as for the known line, but with f=1, and with the wavelength set to some value (e.g. middle of spectrum of interest); when returning the results, make sure we include the *actual* central wavelength. 
