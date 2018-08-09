@@ -1,7 +1,7 @@
 Following our brainstorm on Aug 7, here is what we decided about what the code should be able to do: 
  
 * No restrictions on input (wavelength & intensity): no specific resolving power, not necessarily normalized. 
-* Should be able to fit both absorption and emission profiles, and include a Chebyshev polynomial continuum fitting term. 
+* Should be able to fit absorption profiles, and include a Chebyshev polynomial continuum fitting term. In a later stage, we may add emission. 
 * There should be Quality Control: some measurement of quality of fit (e.g. chi-square) and should return uncertainties on the parameters (either through chi-square or Monte Carlo approach). 
 * Code should be able to automatically fit multiple components in the same line and use e.g. an F-test to decide how many components to keep. 
 * We should stick to functions where it is the optical depth that is the Voigt profile and then fit exp(-tau), rather than the line directly. 
