@@ -52,3 +52,139 @@ Simple test: use all 4 lines for a single cloud Na line.
 Ultimate test: use all 4 lines for a multi-cloud line of sight. 
 
 
+### Dataset 1:
+Single Voigt profile
+
+Test 1
+
+Error can be added for test 2
+
+Error and a continuum can be added for test 3
+
+`lambda_c = 5890A`
+
+`R = 80,000`
+
+`column density = 12.34`
+
+`Doppler parameter = 3.47`
+
+`continuum = 1.0`
+
+`error = 0`
+
+### Dataset 2:
+Single Voigt profile
+
+Test 4
+
+`lambda_c = 5890A`
+
+`R = 10,000`
+
+`column density = 12.34`
+
+`Doppler parameter = 3.47`
+
+`continuum = 0.005 * wavelength + 0.002`
+
+`error = Gaussian distribution of width 0.05 of normalized intensity`
+
+### Dataset 3:
+Single Voigt profile
+
+Test 5
+
+`lambda_c = 5890A`
+
+`delta_lambda = 0.08A` (linear)
+
+`column density = 12.34`
+
+`Doppler parameter = 3.47`
+
+`continuum = 0.005 * wavelength + 0.002`
+
+`error = Gaussian distribution of width 0.05 of normalized intensity`
+
+### Dataset 4:
+Single Voigt profile
+
+Test 6
+
+`lambda_c = 5890A`
+
+`delta_lambda = non-linear/non-uniform`
+
+`column density = 12.34`
+
+`Doppler parameter = 3.47`
+
+`continuum = 0.005 * wavelength + 0.002`
+
+`error = Gaussian distribution of width 0.05 of normalized intensity`
+
+### Dataset 5:
+Two Voigt profiles
+
+Multi-test 1
+
+* profile 1
+
+`lambda_c = 5890A`
+
+`R = 80,000`
+
+`column density = 12.34`
+
+`Doppler parameter = 3.47`
+
+`continuum = 0.005 * wavelength + 0.002`
+
+`error = Gaussian distribution of width 0.05 of normalized intensity`
+
+* profile 2
+
+`lambda_c = close/medium/far` (one dataset or three?)
+
+`R = 80,000`
+
+`column density = 11.17`
+
+`Doppler parameter = 4.13`
+
+`error = Gaussian distribution of width 0.05 of normalized intensity`
+
+### Dataset 6:
+Two(+) Voigt profiles (Na lines)
+
+Multi-test 2
+
+* profile 1
+
+`lambda_c = 5890A`
+
+`R = 80,000`
+
+`column density = 12.34`
+
+`Doppler parameter = 3.47`
+
+`continuum = 0.005 * wavelength + 0.002`
+
+`error = Gaussian distribution of width 0.05 of normalized intensity`
+
+* profile 2(+) (changing lambda_c only)
+
+`lambda_c = 5896A`
+
+`R = 80,000`
+
+`column density = 12.34`
+
+`Doppler parameter = 3.47`
+
+`error = Gaussian distribution of width 0.05 of normalized intensity`
+
+
+
