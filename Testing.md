@@ -32,6 +32,10 @@ This test is similar to test 3, with fixed delta_lambda = 0.08 A.
 ### Voigt fitting 6:
 This test is similar to test 3, with a nonlinear wavelength grid.
 
+### Add test for chi-square and uncertainties on parameters. 
+### error estimation:
+In this test, we run the test 3 for 100 times and return the error estimation for all returned parameters.
+
 ### multi-component Voigt fitting 1:
 In this test, we added the following component to test 3 to check the multi-component Voigt fitting of edibles package
 
@@ -39,9 +43,12 @@ In this test, we added the following component to test 3 to check the multi-comp
 
   `Doppler parameter = 4.13`
 
+Need a test for widely separated lines; slightly blended lines and overlapping lines. Routine should decide on number of components automatically. 
+
 ### multi-component Voigt fitting 2:
 In this test, we want to check the modeling of multi-transition of the same line simultaneously. Therefore add the NaI D line at 5896 A with to the component of test 3.
 
+Simple test: use all 4 lines for a single cloud Na line. 
+Ultimate test: use all 4 lines for a multi-cloud line of sight. 
 
-### error estimation:
-In this test, we run the test 3 for 100 times and return the error estimation for all returned parameters.
+
