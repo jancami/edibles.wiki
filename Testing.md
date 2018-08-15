@@ -125,9 +125,9 @@ Test 6
 `error = Gaussian distribution of width 0.05 of normalized intensity`
 
 ### Dataset 5:
-Two Voigt profiles
+Two Voigt profiles (overlapping)
 
-Multi-test 1
+Multi-test 1.1
 
 * profile 1
 
@@ -143,9 +143,9 @@ Multi-test 1
 
 `error = Gaussian distribution of width 0.05 of normalized intensity`
 
-* profile 2
+* profile 2 
 
-`lambda_c = close/medium/far` (one dataset or three?)
+`lambda_c = 5980.15A`
 
 `R = 80,000`
 
@@ -156,6 +156,68 @@ Multi-test 1
 `error = Gaussian distribution of width 0.05 of normalized intensity`
 
 ### Dataset 6:
+Two Voigt profiles (medium)
+
+Multi-test 1.2
+
+* profile 1
+
+`lambda_c = 5890A`
+
+`R = 80,000`
+
+`column density = 12.34`
+
+`Doppler parameter = 3.47`
+
+`continuum = 0.005 * wavelength + 0.002`
+
+`error = Gaussian distribution of width 0.05 of normalized intensity`
+
+* profile 2 
+
+`lambda_c = 5980.28A`
+
+`R = 80,000`
+
+`column density = 11.17`
+
+`Doppler parameter = 4.13`
+
+`error = Gaussian distribution of width 0.05 of normalized intensity`
+
+### Dataset 7:
+Two Voigt profiles (far)
+
+Multi-test 1.3
+
+* profile 1
+
+`lambda_c = 5890A`
+
+`R = 80,000`
+
+`column density = 12.34`
+
+`Doppler parameter = 3.47`
+
+`continuum = 0.005 * wavelength + 0.002`
+
+`error = Gaussian distribution of width 0.05 of normalized intensity`
+
+* profile 2 
+
+`lambda_c = 5982A`
+
+`R = 80,000`
+
+`column density = 11.17`
+
+`Doppler parameter = 4.13`
+
+`error = Gaussian distribution of width 0.05 of normalized intensity`
+
+### Dataset 8:
 Two(+) Voigt profiles (Na lines)
 
 Multi-test 2
