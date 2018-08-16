@@ -82,7 +82,7 @@ Test 4
 
 `R = 10,000`
 
-`column density = 12.34`
+`column density = 12.89`
 
 `Doppler parameter = 3.47`
 
@@ -145,7 +145,7 @@ Multi-test 1.1
 
 * profile 2 
 
-`lambda_c = 5980.15A`
+`lambda_c = 5890.2A`
 
 `R = 80,000`
 
