@@ -176,7 +176,7 @@ Multi-test 1.2
 
 * profile 2 
 
-`lambda_c = 5980.28A`
+`lambda_c = 5890.28A`
 
 `R = 80,000`
 
@@ -207,7 +207,7 @@ Multi-test 1.3
 
 * profile 2 
 
-`lambda_c = 5982A`
+`lambda_c = 5891A`
 
 `R = 80,000`
 
