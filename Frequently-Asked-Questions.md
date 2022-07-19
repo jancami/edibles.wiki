@@ -7,12 +7,13 @@ It will also help current students to write introductions for papers/reports, pr
 
 —---------------------------------------------------------------------------------------------------------
 
-1.>  What do we understand by interstellar bands? And why are we calling them ‘diffused’?
+### 1. What do we understand by interstellar bands? And why are we calling them ‘diffused’?
+
 The targets which we have are basically molecular clouds (sometimes near the star-forming region), which are known for their rich chemistry. When we analyze the spectra obtained and filter out the stellar lines, then what we get is basically the absorption lines of the molecules in that target molecular cloud. However, those lines are not a single line, but a set of lines, which appear to be fuzzy, jumbled up and coagulated on the spectra. They are very wide bands and hence we call them “Diffused” Interstellar Bands (DIB). The figure below shows how wide DIBs (black) is compared to Narrow atomic lines like the sodium line (red) shown here. 
 
 
 
-2. Why is it ‘Interstellar”?
+### 2. Why is it ‘Interstellar”?
 
 We are trying to detect molecules that are present in the medium between the stars of the galaxy. So, we focus on lines that are present in the spectra which come only from these molecules, masking or removing the contribution of lines and part of spectra coming from the star itself which we have taken the spectra of.
 
@@ -20,23 +21,17 @@ There are 2 (or more) pieces of evidence that DIBs are interstellar and not stel
 It was established that they are of interstellar origin because there are no periodic oscillations in the position of absorption bands due to the Doppler shift. Instead, DIBs are found to be stationary [(Merrill, 1936)](https://www.zotero.org/google-docs/?KuV9U4). It implies that they are caused by the molecules in the Interstellar medium - gas and dust between the stars.
 It was further verified when observational surveys [(Herbig, 1993; Friedman et al., 2011)](https://www.zotero.org/google-docs/?FyLrg8) found DIBs strength increases with increasing distance and column density of Interstellar medium.
 
-It has been 100 years since the first DIB was found, why is it so difficult to find DIB carriers?
+### 3. It has been 100 years since the first DIB was found, why is it so difficult to find DIB carriers?
 
 There are more than million possibilities of molecules and even combinations of those due to the environmental conditions of the source under investigation.
 Potential DIB carriers have bands at almost same wavelength range
-We need high-resolution data over a wide range of wavelength 
-(like EDIBLES)
-Any more reasons?
+We need high-resolution data over a wide range of wavelength (like EDIBLES)
+
+### 4. How do EDIBLES distinguish interstellar spectra from stellar spectra? On what conditions/characteristics? 
 
 
 
-
-
-How do EDIBLES distinguish interstellar spectra from stellar spectra? On what conditions/characteristics? 
-
-
-
-What is EDIBLES data about?
+### 5. What is EDIBLES data about?
 EDIBLES data is a large collection of about 400 diffuse absorption bands from spectra of interstellar medium (obtained from spectra of stars after removal of just the spectra of the star) along around 120 lines of sight obtained using spectrograph of VLT. It is to be used to identify the constituent molecules and elements of the interstellar medium present in our galaxy, if one is to compare them with data of bands taken in laboratory under induced. conditions similar to the ISM.
 
 What conditions/parameters filtered out EDIBLES targets?
