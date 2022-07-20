@@ -3,7 +3,7 @@ This page is an initiative by students in Jan Cami’s research group.
 This page consists of a lot of questions (which were either asked to us when presenting our research, or questions we think are important to discuss). The idea is that anyone who is getting started on DIBs can give a read and obtain a good idea of what DIBs are and what the EDIBLES program is about. 
 It will also help current students to write introductions for papers/reports, prepare for conferences, get a good idea about the interstellar medium and their work on DIBs etc. This is also a way to document our discussions and make it available to others. 
 
-@Collabrators Feel free to add answers/ more questions to the list! 
+@Collaborators Feel free to add answers/ more questions to the list! 
 
 Happy Reading!
 
