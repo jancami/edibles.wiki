@@ -1,6 +1,6 @@
 Hello World! Welcome to EDIBLES! 
 
-- What are DIBs? Review papers. 
+- What are DIBs? Read some review papers. 
 - What is EDIBLES? EDIBLES papers. EDIBLES data download 
 - Radiative Transfer physics: [https://www.overleaf.com/read/rnrvcwdrrrsw](https://www.overleaf.com/read/rnrvcwdrrrsw)
 - create github account
