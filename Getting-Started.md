@@ -5,7 +5,10 @@ What are the DIBs? Here are a few review papers:
 *  Herbig 1995 [https://articles.adsabs.harvard.edu/pdf/1995ARA%26A..33...19H](https://articles.adsabs.harvard.edu/pdf/1995ARA%26A..33...19H)
 * Sarre 2006 [https://arxiv.org/pdf/astro-ph/0608113.pdf](https://arxiv.org/pdf/astro-ph/0608113.pdf)
 
-2. What is EDIBLES? 
+# What is EDIBLES? 
+The ESO Diffuse Interstellar Band Large Exploration Survey. Read about it here: 
+* Cox et al. 2017: Detailed Description of EDIBLES program [https://www.aanda.org/articles/aa/pdf/2017/10/aa30912-17.pdf](https://www.aanda.org/articles/aa/pdf/2017/10/aa30912-17.pdf)
+* Cami et al., 2018: General description [https://www.eso.org/sci/publications/messenger/archive/no.171-mar18/messenger-no171-31-36.pdf](https://www.eso.org/sci/publications/messenger/archive/no.171-mar18/messenger-no171-31-36.pdf)
 * EDIBLES papers. EDIBLES data download 
 - Radiative Transfer physics: [https://www.overleaf.com/read/rnrvcwdrrrsw](https://www.overleaf.com/read/rnrvcwdrrrsw)
 - create github account
