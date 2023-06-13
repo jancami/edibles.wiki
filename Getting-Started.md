@@ -1,6 +1,6 @@
 Hello World! Welcome to EDIBLES! Here are a few things to get you started: 
 
-1. ### # **The diffuse interstellar bands (DIBs)**
+1. # The diffuse interstellar bands (DIBs)
 * What are DIBs? Read some review papers: 
  [https://articles.adsabs.harvard.edu/pdf/1995ARA%26A..33...19H](https://articles.adsabs.harvard.edu/pdf/1995ARA%26A..33...19H)
 
