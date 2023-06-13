@@ -15,7 +15,7 @@ More detailed descriptions are in the series of EDIBLES papers:
 EDIBLES data download 
 - Radiative Transfer physics: [https://www.overleaf.com/read/rnrvcwdrrrsw](https://www.overleaf.com/read/rnrvcwdrrrsw)
 - create github account
-- how to install: python, git, github
+- how to install: python, git [https://github.com/git-guides/install-git](https://github.com/git-guides/install-git), github
 - how to work with github: pull requests
 
 - "User's" manual for edibles github
