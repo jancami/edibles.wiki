@@ -1,8 +1,11 @@
-Hello World! Welcome to EDIBLES! 
+Hello World! Welcome to EDIBLES! Here are a few things to get you started: 
 
-- What are DIBs? Read some review papers: 
-* [https://articles.adsabs.harvard.edu/pdf/1995ARA%26A..33...19H](https://articles.adsabs.harvard.edu/pdf/1995ARA%26A..33...19H)
-- What is EDIBLES? EDIBLES papers. EDIBLES data download 
+1. The diffuse interstellar bands (DIBs)
+* What are DIBs? Read some review papers: 
+ [https://articles.adsabs.harvard.edu/pdf/1995ARA%26A..33...19H](https://articles.adsabs.harvard.edu/pdf/1995ARA%26A..33...19H)
+
+2. What is EDIBLES? 
+* EDIBLES papers. EDIBLES data download 
 - Radiative Transfer physics: [https://www.overleaf.com/read/rnrvcwdrrrsw](https://www.overleaf.com/read/rnrvcwdrrrsw)
 - create github account
 - how to install: python, git, github
