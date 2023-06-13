@@ -12,6 +12,10 @@ The ESO Diffuse Interstellar Band Large Exploration Survey. A very general descr
 More detailed descriptions are in the series of EDIBLES papers: 
 * Cox et al. 2017: EDIBLES I (Pilot paper -- detailed Description of EDIBLES program) [https://www.aanda.org/articles/aa/pdf/2017/10/aa30912-17.pdf](https://www.aanda.org/articles/aa/pdf/2017/10/aa30912-17.pdf)
 * Lallement et al., 2018: EDIBLES II - The detectability of C60+ bands [https://www.aanda.org/articles/aa/pdf/2018/06/aa32647-18.pdf](https://www.aanda.org/articles/aa/pdf/2018/06/aa32647-18.pdf)
+* Elyajouri et al., 2017: EDIBLES III - C2-DIBs and their profiles  [https://www.aanda.org/articles/aa/pdf/2018/08/aa33105-18.pdf](https://www.aanda.org/articles/aa/pdf/2018/08/aa33105-18.pdf)
+* Bacalla et al., 2019: EDIBLES IV - Cosmic ray ionization rates in diffuse clouds from near-ultraviolet observations of interstellar OH+ [https://www.aanda.org/articles/aa/pdf/2019/02/aa33039-18.pdf](https://www.aanda.org/articles/aa/pdf/2019/02/aa33039-18.pdf)
+* MacIsaac et al., 2022: EDIBLES V - [https://www.aanda.org/articles/aa/pdf/2022/06/aa42225-21.pdf](https://www.aanda.org/articles/aa/pdf/2022/06/aa42225-21.pdf)
+
 EDIBLES data download 
 - Radiative Transfer physics: [https://www.overleaf.com/read/rnrvcwdrrrsw](https://www.overleaf.com/read/rnrvcwdrrrsw)
 - create github account
