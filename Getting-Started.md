@@ -8,4 +8,6 @@ Hello World! Welcome to EDIBLES!
 - how to work with github: pull requests
 
 - "User's" manual for edibles github
+- Introductory python course:
+
 
