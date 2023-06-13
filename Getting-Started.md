@@ -1,8 +1,8 @@
 Hello World! Welcome to EDIBLES! Here are a few things to get you started: 
 
 # The diffuse interstellar bands (DIBs)
-* What are DIBs? Read some review papers: 
- [https://articles.adsabs.harvard.edu/pdf/1995ARA%26A..33...19H](https://articles.adsabs.harvard.edu/pdf/1995ARA%26A..33...19H)
+* What are the DIBs? Here are a few review papers: 
+Herbig 1995 [https://articles.adsabs.harvard.edu/pdf/1995ARA%26A..33...19H](https://articles.adsabs.harvard.edu/pdf/1995ARA%26A..33...19H)
 
 2. What is EDIBLES? 
 * EDIBLES papers. EDIBLES data download 
