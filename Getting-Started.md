@@ -18,12 +18,14 @@ More detailed descriptions are in the series of EDIBLES papers:
 
 To download the EDIBLES data, go to our dedicated server [https://edibles.astro.uwo.ca/](https://edibles.astro.uwo.ca/). The first three links on that page are all you need. You will need to ask Jan for the username and password. 
 
-- Radiative Transfer physics: [https://www.overleaf.com/read/rnrvcwdrrrsw](https://www.overleaf.com/read/rnrvcwdrrrsw)
-- create github account
-- how to install: python, git [https://github.com/git-guides/install-git](https://github.com/git-guides/install-git), github
-- how to work with github: pull requests
+# Git and Github
+* create github account
+* how to install: python, git [https://github.com/git-guides/install-git](https://github.com/git-guides/install-git), github
+* how to work with github: pull requests
 
-- "User's" manual for edibles github
-- Introductory python course:
+# Other stuff
+* Radiative Transfer physics: [https://www.overleaf.com/read/rnrvcwdrrrsw](https://www.overleaf.com/read/rnrvcwdrrrsw) 
+* "User's" manual for edibles github
+* Introductory python course:
 
 
