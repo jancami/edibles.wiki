@@ -6,10 +6,12 @@ What are the DIBs? Here are a few review papers:
 * Sarre 2006 [https://arxiv.org/pdf/astro-ph/0608113.pdf](https://arxiv.org/pdf/astro-ph/0608113.pdf)
 
 # What is EDIBLES? 
-The ESO Diffuse Interstellar Band Large Exploration Survey. Read about it here: 
-* Cox et al. 2017: Detailed Description of EDIBLES program [https://www.aanda.org/articles/aa/pdf/2017/10/aa30912-17.pdf](https://www.aanda.org/articles/aa/pdf/2017/10/aa30912-17.pdf)
+The ESO Diffuse Interstellar Band Large Exploration Survey. A very general descrption is in the Messenger paper: 
 * Cami et al., 2018: General description [https://www.eso.org/sci/publications/messenger/archive/no.171-mar18/messenger-no171-31-36.pdf](https://www.eso.org/sci/publications/messenger/archive/no.171-mar18/messenger-no171-31-36.pdf)
-* EDIBLES papers. EDIBLES data download 
+More detailed descriptions are in the series of EDIBLES papers: 
+* Cox et al. 2017: EDIBLES I (Pilot paper -- detailed Description of EDIBLES program) [https://www.aanda.org/articles/aa/pdf/2017/10/aa30912-17.pdf](https://www.aanda.org/articles/aa/pdf/2017/10/aa30912-17.pdf)
+* Lallement et al., 2018: EDIBLES II - The detectability of C60+ bands [https://www.aanda.org/articles/aa/pdf/2018/06/aa32647-18.pdf](https://www.aanda.org/articles/aa/pdf/2018/06/aa32647-18.pdf)
+EDIBLES data download 
 - Radiative Transfer physics: [https://www.overleaf.com/read/rnrvcwdrrrsw](https://www.overleaf.com/read/rnrvcwdrrrsw)
 - create github account
 - how to install: python, git, github
