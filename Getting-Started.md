@@ -16,7 +16,8 @@ More detailed descriptions are in the series of EDIBLES papers:
 * Bacalla et al., 2019: EDIBLES IV - Cosmic ray ionization rates in diffuse clouds from near-ultraviolet observations of interstellar OH+ [https://www.aanda.org/articles/aa/pdf/2019/02/aa33039-18.pdf](https://www.aanda.org/articles/aa/pdf/2019/02/aa33039-18.pdf)
 * MacIsaac et al., 2022: EDIBLES V - Line profile variations in the λλ5797, 6379, and 6614 diffuse interstellar bands as a tool to constrain carrier sizes  [https://www.aanda.org/articles/aa/pdf/2022/06/aa42225-21.pdf](https://www.aanda.org/articles/aa/pdf/2022/06/aa42225-21.pdf)
 
-EDIBLES data download 
+To download the EDIBLES data, go to our dedicated server [https://edibles.astro.uwo.ca/](https://edibles.astro.uwo.ca/). The first three links on that page are what you need. You will need to ask Jan for the username and password. 
+
 - Radiative Transfer physics: [https://www.overleaf.com/read/rnrvcwdrrrsw](https://www.overleaf.com/read/rnrvcwdrrrsw)
 - create github account
 - how to install: python, git [https://github.com/git-guides/install-git](https://github.com/git-guides/install-git), github
