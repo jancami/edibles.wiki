@@ -1,5 +1,7 @@
 Welcome to the edibles-lips wiki!
 
+Documentation of this repository can be found on [Read the Docs](https://edibles.readthedocs.io/en/latest/index.html).
+
 
 **Testing:**
 
