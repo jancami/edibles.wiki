@@ -10,6 +10,15 @@ If you don't have a lot of time, here are some essential commands, you will need
 `git clone https://github.com/jancami/edibles.git`
 
 With this command you download the EDIBLES repository.
+Essentially you get a full copy of the repository.
+
+### Checkout a branch.
+`git switch -c branch_name --track origin/branch_name`
+
+You need this command to switch to another remote branch.
+By default (when you cloned the repository), you are on the master branch.
+The master branch should always work and is usually protected from being altered by anyone else than the project owner.
+
 
 
 
