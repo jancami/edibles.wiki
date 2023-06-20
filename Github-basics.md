@@ -5,3 +5,11 @@ If you have a lot of time and interest, you can master the other aspects of gith
 
 # Important commands
 If you don't have a lot of time, here are some essential commands, you will need to work with the EDIBLES repository.
+
+### Clone the EDIBLES repository
+`git clone https://github.com/jancami/edibles.git`
+
+With this command you download the EDIBLES repository.
+
+
+
