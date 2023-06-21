@@ -3,11 +3,6 @@ To understand the basics, you should be a bit learning by doing (the best kind o
 For that, make your own github project following [this Tutorial](https://docs.github.com/en/get-started/quickstart/hello-world).
 If you have a lot of time and interest, you can master the other aspects of github at this [Quickstart site](https://docs.github.com/en/get-started/quickstart).
 
-# Extended Tutorial
-After finishing the hello-world tutorial, you will learn some important git commands which you will need for the EDIBLES repository in this extended tutorial.
-
-
-
 # Important commands
 If you don't have a lot of time, here are some essential commands, you will need to work with the EDIBLES repository.
 
