@@ -13,4 +13,25 @@ You see the remote url with this command:
 And you see all branches with this command:
 `git branch -a`
 
-Make a new branch on the github website, by clicking on 
+Make a new branch on the github website, lets call it "user".
+In this directory, make a Python file which defines a function.
+This function can be imported for other applications.
+
+Now look if the branch is listed on your computer:
+`git branch -a`
+
+You see that it is not listed. This is because we did not fetch the latest information from the github project. We can do this by using:
+`git fetch`
+
+Now run `git branch -a` again, and the branch is listed.
+
+Switch to the branch using:
+`git switch -c user --track origin/user`
+
+Make a new directory:
+
+`mkdir w-dir`
+
+and a Python file, which uses the function in 
+
+
