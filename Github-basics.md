@@ -3,6 +3,11 @@ To understand the basics, you should be a bit learning by doing (the best kind o
 For that, make your own github project following [this Tutorial](https://docs.github.com/en/get-started/quickstart/hello-world).
 If you have a lot of time and interest, you can master the other aspects of github at this [Quickstart site](https://docs.github.com/en/get-started/quickstart).
 
+# Extended Tutorial
+After finishing the hello-world tutorial, you will learn some important git commands which you will need for the EDIBLES repository in this extended tutorial.
+
+
+
 # Important commands
 If you don't have a lot of time, here are some essential commands, you will need to work with the EDIBLES repository.
 
@@ -25,7 +30,7 @@ The master branch should always work and is usually protected from being altered
 
 To push your local project, it is best to use an ssh key, so github know it can trust your computer.
 The key is saved by default in "~/.ssh/id_ed25519.pub".
-You have to copy the key into the list of trusted keys of your github account.
+You have to copy the key into the list of trusted keys of your github account (In your account settings under "SSH and GPG keys").
 
 
 
