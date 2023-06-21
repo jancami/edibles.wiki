@@ -19,6 +19,12 @@ You need this command to switch to another remote branch.
 By default (when you cloned the repository), you are on the master branch.
 The master branch should always work and is usually protected from being altered by anyone else than the project owner.
 
+### Generate an ssh key
+`ssh-keygen -t ed25519 -C "<comment>"`
+To push your local project, it is best to use an ssh key, so github know it can trust your computer.
+The key is saved by default in "~/.ssh/id_ed25519.pub".
+You have to copy the key into the list of trusted keys of your github account.
+
 
 
 
