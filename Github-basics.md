@@ -24,6 +24,7 @@ The master branch should always work and is usually protected from being altered
 ### Reset a branch
 It might happen that you found a bug and a fix was pushed on the github.
 You can overwrite your local branch by first resetting it to the last commit:
+
 `git reset --hard HEAD`
 
 , and then pulling the latest commit:
