@@ -21,6 +21,13 @@ You need this command to switch to another remote branch.
 By default (when you cloned the repository), you are on the master branch.
 The master branch should always work and is usually protected from being altered by anyone else than the project owner.
 
+### Reset a branch
+It might happen that you found a bug and a fix was pushed on the github.
+You can overwrite your local branch by first resetting it to the last commit:
+`git reset --hard HEAD`
+, and then pulling the latest commit:
+`git pull`
+
 ### Generate an ssh key
 `ssh-keygen -t ed25519 -C "<comment>"`
 
