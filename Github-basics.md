@@ -28,6 +28,7 @@ You can overwrite your local branch by first resetting it to the last commit:
 `git reset --hard HEAD`
 
 , and then pulling the latest commit:
+
 `git pull`
 
 ### Generate an ssh key
