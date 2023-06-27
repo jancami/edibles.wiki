@@ -28,4 +28,8 @@ To download the EDIBLES data, go to our dedicated server [https://edibles.astro.
 * "User's" manual for edibles github
 * Introductory python course:
 
+# Other DIB papers:
+[Huang & Oka (2015)](https://arxiv.org/pdf/1603.03119.pdf) modelled the 5797 Angstrom DIB assuming polar molecules, which implies a very low rotational temperature of approximately 2.7K of the carrier molecule due to rotational cooing.
+They also provide a very detailed discussion about the symmetry and size of possible carrier molecules.
+
 
