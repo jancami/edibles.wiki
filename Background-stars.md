@@ -1,0 +1,1 @@
+A good website to get an idea of blending stellar lines can be found [here](https://www.lsw.uni-heidelberg.de/projects/hot-stars/websynspec.php).
