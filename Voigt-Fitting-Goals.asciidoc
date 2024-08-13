@@ -18,7 +18,7 @@ There are two cases:
 . Known line: f and lambda are known; 4 parameters remain: b, Gamma, N, v_cloud (note that v_cloud is not included in the VoigtFit paper). 
 . Unknown line: ambiguity between f and N for intensity, and between lambda and v_cloud for position of line. Use the same function as for the known line, but with f=1, and with the wavelength set to some value (e.g. middle of spectrum of interest); when returning the results, make sure we include the *actual* central wavelength. 
 
-
+![IMG_7232](https://github.com/user-attachments/assets/e55a212e-13d9-4633-ba81-3e9c6d1365ac)
 
 
 
