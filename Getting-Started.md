@@ -16,6 +16,11 @@ More detailed descriptions are in the series of EDIBLES papers:
 * Bacalla et al., 2019: EDIBLES IV - Cosmic ray ionization rates in diffuse clouds from near-ultraviolet observations of interstellar OH+ [https://www.aanda.org/articles/aa/pdf/2019/02/aa33039-18.pdf](https://www.aanda.org/articles/aa/pdf/2019/02/aa33039-18.pdf)
 * MacIsaac et al., 2022: EDIBLES V - Line profile variations in the λλ5797, 6379, and 6614 diffuse interstellar bands as a tool to constrain carrier sizes  [https://www.aanda.org/articles/aa/pdf/2022/06/aa42225-21.pdf](https://www.aanda.org/articles/aa/pdf/2022/06/aa42225-21.pdf)
 * Farhang et al., 2023: EDIBLES VI - Searching for time variations of interstellar absorption features [https://www.aanda.org/articles/aa/pdf/2023/10/aa37581-20.pdf](https://www.aanda.org/articles/aa/pdf/2023/10/aa37581-20.pdf)
+* Fan et al., 2024: EDIBLES VII - A survey of C2 and C3 in interstellar clouds [https://www.aanda.org/articles/aa/pdf/2024/01/aa43910-22.pdf] (https://www.aanda.org/articles/aa/pdf/2024/01/aa43910-22.pdf)
+* Ebenbichler et al., 2024: EDIBLES VIII - Band profile alignment of diffuse interstellar bands [https://www.aanda.org/articles/aa/pdf/2024/06/aa48871-23.pdf](https://www.aanda.org/articles/aa/pdf/2024/06/aa48871-23.pdf)
+* Bhatt et al., 2025: EDIBLES IX - Simulations of the λ6614 DIB Profile Variations: A Surprising Connection with CH+ [https://pubs.acs.org/doi/10.1021/acsearthspacechem.4c00238] (https://pubs.acs.org/doi/10.1021/acsearthspacechem.4c00238)
+* Ebenbichler et al., 2025: EDIBLES X - The 6196 Å diffuse interstellar band: Identification of side DIBs
+as an indication of a small carrier molecule [https://www.aanda.org/articles/aa/pdf/2025/03/aa53259-24.pdf] (https://www.aanda.org/articles/aa/pdf/2025/03/aa53259-24.pdf)
 
 To download the EDIBLES data, go to our dedicated server [https://edibles.astro.uwo.ca/](https://edibles.astro.uwo.ca/). The first three links on that page are all you need. You will need to ask Jan for the username and password. 
 
